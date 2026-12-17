@@ -1,0 +1,27 @@
+CONTROL DE CÁMARAS DE VIDEOVIGILANCIA - ATE
+==============================================
+
+ARCHIVOS
+- index.html: sistema web y mapa Leaflet.
+- camaras.js: base editable para registrar cámaras.
+- camara_icono.svg: icono que aparece en cada punto del mapa.
+- camara_educativa.svg: ilustración del panel de detalle.
+- Se conservaron los logos, recursos originales y polígonos de las zonas.
+
+CÓMO AGREGAR CÁMARAS
+1. Abre camaras.js con Visual Studio Code o Bloc de notas.
+2. Agrega objetos dentro de window.CAMARAS_ATE = [ ... ].
+3. Completa las coordenadas reales en lat y lng.
+4. Categorías permitidas: EXISTENTE, PROYECTO, COLEGIO, EN_PROCESO.
+5. Bases permitidas: MAYORAZGO, SALAMANCA, VITARTE, SANTA CLARA, HUAYCAN.
+6. Para cámaras en colegios, completa el campo colegio.
+7. Guarda y vuelve a cargar index.html en el navegador.
+
+IMPORTANTE
+- Se retiraron los 296 puntos antiguos de firmas para no mostrarlos como cámaras.
+- El inventario comienza vacío. Los puntos aparecerán cuando registres cámaras.
+- Los filtros por base y categoría se pueden combinar.
+- El resumen cuenta el total de cámaras por categoría.
+- El panel de detalle muestra código, dirección, base, categoría, coordenadas,
+  observaciones y, cuando corresponde, el nombre de la institución educativa.
+- El mapa Leaflet y el mapa base necesitan conexión a internet.
